@@ -1,0 +1,8 @@
+{
+  "name": "LuvTheCinema",
+  "description": "A premium, aesthetic video streaming platform to browse movies, watch content, and share ratings/comments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
